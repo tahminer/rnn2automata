@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / outputs (don’t commit)
+data/raw/
+data/processed/
+outputs/
+
+# OS / editor
+.DS_Store
+.vscode/
